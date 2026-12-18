@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:asp"]={"aspota":[1059288]};

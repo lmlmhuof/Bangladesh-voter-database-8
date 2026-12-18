@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:boi"]={"boi":[36317],"boikonth":[186877],"boisagu":[337232],"boirot":[372543],"boij":[416289,4,228998,2],"boiku":[601021],"boitul":[1102441,61167],"boidj":[1127521]};

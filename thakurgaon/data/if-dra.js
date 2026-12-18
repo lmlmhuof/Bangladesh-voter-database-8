@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dra"]={"dram":[75990,33553],"drabar":[227815,253116,14318,12570],"drasotula":[689340],"dran":[786111]};

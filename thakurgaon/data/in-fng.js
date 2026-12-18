@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fng"]={"fngulu":[56306],"fnglu":[535799,148332],"fnga":[565491]};

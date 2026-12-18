@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jdo"]={"jdol":[292393,2]};

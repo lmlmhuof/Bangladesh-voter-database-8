@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usn"]={"usnor":[744830]};

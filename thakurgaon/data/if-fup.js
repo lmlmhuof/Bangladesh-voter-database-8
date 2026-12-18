@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fup"]={"fupen":[784184,262225,2234]};

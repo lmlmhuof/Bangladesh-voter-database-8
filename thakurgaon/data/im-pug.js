@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pug"]={"pugoli":[825529,67403]};

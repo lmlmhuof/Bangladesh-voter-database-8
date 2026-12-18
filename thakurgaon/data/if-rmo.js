@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rmo"]={"rmon":[73221,576121]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ark"]={"arkalid":[472344],"arktar":[1084983]};

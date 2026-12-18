@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teu"]={"teusa":[1002750]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rka"]={"rkatun":[410007,558906,67414,75734,30983]};

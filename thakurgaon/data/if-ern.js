@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ern"]={"erng":[1021248]};

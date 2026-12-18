@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ege"]={"egenu":[596918,224,156]};

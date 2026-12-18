@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:daj"]={"dajomun":[304884],"daju":[365802,384663,387300],"dajul":[755297,294316,22082]};

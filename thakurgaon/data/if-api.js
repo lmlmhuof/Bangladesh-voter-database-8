@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:api"]={"apir":[13616,711073],"apijan":[44967],"apil":[101724,59283],"apisur":[372492,667,76,761733],"apin":[1064557]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:urj"]={"urj":[1131966,2,1]};

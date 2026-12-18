@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nge"]={"ngesor":[105390]};

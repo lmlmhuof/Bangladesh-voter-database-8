@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oku"]={"okuni":[74898],"okula":[273270],"okuyajan":[831954],"okuron":[1100360]};

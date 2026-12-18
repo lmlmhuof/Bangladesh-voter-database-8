@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rua"]={"ruaposi":[272413]};

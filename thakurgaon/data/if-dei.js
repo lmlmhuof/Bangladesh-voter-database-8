@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dei"]={"deimotodin":[1056334]};

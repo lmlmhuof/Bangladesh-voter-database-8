@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:geg"]={"gegi":[1004762]};

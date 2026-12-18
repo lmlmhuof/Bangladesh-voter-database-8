@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tat"]={"tatukiyaru":[550064],"tatijan":[721750]};

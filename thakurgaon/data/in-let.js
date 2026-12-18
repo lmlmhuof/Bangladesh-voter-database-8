@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:let"]={"letun":[515045,345657,88990],"letunojera":[601943,603,238812,84405,75889,23639,10745],"letiman":[952996],"letina":[1069196]};

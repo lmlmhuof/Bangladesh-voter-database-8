@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ltp"]={"ltpot":[1135003]};

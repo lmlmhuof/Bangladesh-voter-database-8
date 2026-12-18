@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngl"]={"ngli":[797192]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mau"]={"mauri":[17142],"maufujar":[167378],"maun":[176475,317353,533,83473,236665],"mauni":[186562],"mausufa":[249322,260581,673894],"maubur":[449634],"maurina":[493316,21282],"maudi":[587122],"maud":[628161,91062],"maulan":[729037],"maufa":[780103],"maunojera":[835411,2940],"maunojura":[1030944],"maunul":[1112669]};

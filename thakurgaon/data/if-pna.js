@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pna"]={"pnal":[73512],"pnath":[105382,451987,34,34094,48833,257335,996],"pnarayon":[1129416]};

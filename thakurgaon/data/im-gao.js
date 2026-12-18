@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gao"]={"gaori":[294999,16891,52698,15833,239885,247426],"gaoni":[913571]};

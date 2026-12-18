@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opo"]={"opora":[165384,288,149590,69959],"opoti":[421480,132],"opor":[480769,658385,46],"oposing":[1154783]};

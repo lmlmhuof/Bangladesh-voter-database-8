@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rei"]={"reifa":[14641,3441],"reila":[785478],"reima":[919581,140643,27],"reison":[940949,2738,69694,2],"reijun":[1014420,100,528]};

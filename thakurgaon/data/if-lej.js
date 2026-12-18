@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lej"]={"lejar":[449442],"lejur":[672167],"lej":[1137870]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nau"]={"nauya":[206972],"nau":[361497,75429,75,12,656865,54991]};

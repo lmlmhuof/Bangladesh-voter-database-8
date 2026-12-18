@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ele"]={"elekoson":[7773,206773,318330],"elemodin":[62418],"elem":[155228,592891,197611,56329,6,25589],"elek":[327067],"elel":[742999],"elesa":[1072282]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pui"]={"puisanju":[163],"puisaram":[1305],"puisu":[380680]};

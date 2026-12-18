@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leu"]={"leu":[304264,912,450002],"leuli":[944481,6,130]};

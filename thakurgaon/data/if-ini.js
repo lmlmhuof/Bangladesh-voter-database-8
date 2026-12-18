@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ini"]={"ini":[36915],"inijol":[47540,4038,35,149735,188356,313541],"inidros":[88225,248916],"inidoya":[173566,6392,955905],"inijon":[785210],"inirols":[1181925]};

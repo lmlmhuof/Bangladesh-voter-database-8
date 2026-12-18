@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:geg"]={"geguram":[86523],"gego":[295375],"gegos":[678410],"gegola":[691265,47,365633,16058,2247,4,73,1499],"gegu":[899581],"gegaram":[919108]};

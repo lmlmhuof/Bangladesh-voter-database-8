@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pek"]={"peks":[56229],"pekaram":[256581,311],"peka":[304497],"peke":[321133],"peket":[631289,1373],"pekeru":[696886],"pekoru":[698346],"peken":[868196,311693]};

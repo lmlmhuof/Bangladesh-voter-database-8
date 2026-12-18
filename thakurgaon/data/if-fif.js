@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fif"]={"fiful":[373590,76,345],"fifur":[430055]};

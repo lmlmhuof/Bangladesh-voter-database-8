@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anj"]={"anjelo":[1302],"anjoni":[163281],"anju":[245708,53859,130030,63171,72578,144586,250935],"anjamul":[276171],"anjolus":[317320],"anjobali":[371422],"anjukarikor":[491831],"anjukari":[491924],"anjelus":[493149,697719],"anjulus":[496826,78,1017],"anjuman":[524069,81793]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tod"]={"todh":[186744],"tod":[206861,1311],"todonarayon":[207546],"todobir":[227461],"todarok":[253078,149182,51622,2713,415,2,2,52745],"todir":[281725],"todirul":[467098],"todor":[580053],"todomoni":[612364],"todulim":[671569],"todil":[746151],"todarot":[839539],"todu":[861217],"todin":[1002224,53683],"todibot":[1176575]};

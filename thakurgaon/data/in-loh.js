@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:loh"]={"lohit":[152302,474067,434611],"lohani":[467497],"lohotu":[683463,149265,363099,96],"lohobon":[691172],"lohoboti":[1002981],"lohima":[1062403]};

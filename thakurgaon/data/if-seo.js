@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seo"]={"seopa":[499785],"seokot":[730142],"seoyal":[909308,1185],"seogu":[950692],"seodhuri":[1067968]};

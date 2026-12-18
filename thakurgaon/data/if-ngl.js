@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngl"]={"nglal":[364366]};

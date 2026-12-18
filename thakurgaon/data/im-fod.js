@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fod"]={"fodi":[139903,206307],"fodir":[196806],"fodobanu":[254332],"fodeya":[438399],"fodil":[798300],"fodon":[922175,103216],"fodina":[933766],"fodila":[965710],"fodiron":[1087890],"fodogi":[1144140],"fodo":[1149148,105]};

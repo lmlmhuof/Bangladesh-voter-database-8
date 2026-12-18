@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tna"]={"tnarayon":[174389,2,12304],"tnarayan":[207201]};

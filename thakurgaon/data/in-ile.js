@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ile"]={"ilekoson":[532025,2470,257119],"ilesa":[749793,362689],"ileboson":[786468],"ilem":[969845]};

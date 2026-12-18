@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nri"]={"nritj":[397094,80024,679466],"nripa":[924036],"nrireton":[1024186]};

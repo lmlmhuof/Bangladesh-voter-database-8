@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jeh"]={"jehar":[70207,434650],"jeharobi":[72909],"jehadi":[170672,717332],"jeherobi":[347961],"jehadulhok":[546647],"jeher":[758780],"jeherun":[776944,167666,68489,59069,25610,5611],"jehoron":[829832],"jehat":[912294],"jehimon":[944546,8979],"jehirun":[944708],"jehiron":[948752],"jeherul":[1064659,3777],"jehir":[1065211]};

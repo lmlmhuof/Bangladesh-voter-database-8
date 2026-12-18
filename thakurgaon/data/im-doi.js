@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:doi"]={"doiboki":[100575],"doib":[217413],"doi":[793900,294],"doibala":[794242],"doiks":[797315]};

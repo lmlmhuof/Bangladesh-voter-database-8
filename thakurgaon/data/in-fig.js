@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fig"]={"figo":[260368],"figoni":[1150352]};
