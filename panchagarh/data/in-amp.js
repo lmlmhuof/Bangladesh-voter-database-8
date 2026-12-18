@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:amp"]={"ampa":[135877],"ampi":[339547],"amp":[793220]};

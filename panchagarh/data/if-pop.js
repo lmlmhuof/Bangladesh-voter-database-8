@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pop"]={"popijodin":[112830],"popil":[366490,207034],"popirul":[431107],"popor":[584955],"popolu":[760757]};

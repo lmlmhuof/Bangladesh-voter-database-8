@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ast"]={"astajori":[169032],"astana":[404535,9,257,27],"astanur":[777442]};

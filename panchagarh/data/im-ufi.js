@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ufi"]={"ufiya":[222578,177932,23260,126,104567],"ufi":[347855]};

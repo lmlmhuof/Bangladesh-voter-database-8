@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:les"]={"lesum":[132206],"lesar":[241342],"lesu":[610439,3150]};

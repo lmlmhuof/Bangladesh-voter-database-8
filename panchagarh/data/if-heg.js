@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:heg"]={"hegomod":[446907,111],"hegol":[457256],"hega":[602179]};

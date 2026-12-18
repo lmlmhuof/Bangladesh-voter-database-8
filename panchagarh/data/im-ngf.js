@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngf"]={"ngfun":[23670],"ngful":[112901,4,10,30,15,428586,18510,7747,96517]};

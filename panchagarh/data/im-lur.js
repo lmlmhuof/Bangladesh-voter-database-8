@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lur"]={"luriya":[49040],"lurima":[359022]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lor"]={"loroboru":[153518],"loribodin":[245239],"lorifodin":[293814],"lores":[432007],"lorit":[606768],"lorens":[641930,306],"lorot":[775457],"lora":[816605,2,2,1,1,48895],"lorodho":[842607]};

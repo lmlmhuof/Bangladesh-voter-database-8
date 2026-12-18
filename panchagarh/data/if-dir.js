@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dir"]={"dirot":[261143,21640,585633],"diren":[286079,346968],"direndr":[364158,130648,303538],"dires":[434933,30,1588],"dirobin":[516226],"dirogi":[520769],"dirjonath":[606729],"diraj":[658007],"dirod":[840353],"dir":[841117]};

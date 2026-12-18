@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lik"]={"likant":[66172,101],"likin":[150342],"liks":[262254],"likon":[374784,226493,6,2,2,155,31098],"liksorosor":[456175],"likil":[782850,16405]};

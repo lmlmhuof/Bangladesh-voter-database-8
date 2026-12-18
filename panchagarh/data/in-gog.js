@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gog"]={"gogen":[479294,365156,3435],"gogon":[663694,80288]};

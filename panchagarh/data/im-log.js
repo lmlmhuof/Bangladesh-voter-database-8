@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:log"]={"logot":[65575],"logod":[67527,745567]};

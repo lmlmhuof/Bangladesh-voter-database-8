@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:otn"]={"otnesbor":[500385,2],"otnesor":[500461]};

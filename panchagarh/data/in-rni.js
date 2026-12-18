@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rni"]={"rnijum":[213253],"rnimoy":[437495],"rnimol":[487461,288733,62577]};

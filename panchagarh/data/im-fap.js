@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fap"]={"fapi":[444152],"fapotema":[588107],"fapuri":[716208],"fapo":[778319]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jen"]={"jeni":[1530,45982,261218],"jena":[80772,273883,265496],"jenatun":[96281,442494],"jenomin":[214401],"jenoti":[231562],"jenat":[258498],"jenuya":[337981],"jenara":[375845],"jeneba":[564635],"jenarobi":[572525,10874,112333],"jenaton":[610866,67315],"jenarpi":[752757],"jenar":[804109],"jen":[835347],"jeno":[878193]};

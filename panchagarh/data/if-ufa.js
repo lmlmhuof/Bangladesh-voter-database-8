@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufa"]={"ufaj":[146441,2,4,453881],"ufanu":[147436,133319],"ufanon":[819851]};

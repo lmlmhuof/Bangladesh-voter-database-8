@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rso"]={"rsorif":[93742],"rsorifudin":[172545],"rsoma":[415813]};

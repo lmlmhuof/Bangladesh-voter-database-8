@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tig"]={"tigja":[333102,17211,394853,51,17,1190]};

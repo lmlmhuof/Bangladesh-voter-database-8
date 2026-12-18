@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:neb"]={"nebiron":[23237,110096,372371,49124],"nebidhon":[68713,741770,2,54288],"nebimon":[85164],"nebi":[95349,2,360691],"nebuyani":[150982],"nebeli":[515315],"nebijon":[685403,2,2],"nebas":[775114]};

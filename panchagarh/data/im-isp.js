@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isp"]={"ispaton":[514771],"ispahani":[782499,36484,29064]};

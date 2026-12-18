@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pof"]={"pofij":[90176,232,2,237,1181,131158,4960,609931,5324],"pofijudin":[90400],"pofijul":[169082,728,90842],"pofil":[366193,319],"pofaram":[609163],"pofarot":[878485]};

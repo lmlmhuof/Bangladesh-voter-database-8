@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:las"]={"lasima":[60080,281349],"laseda":[65690],"lasoli":[156025],"lasiya":[238280,411047],"lasu":[258926,13859,33460,2,138,34143],"laso":[273085],"lasamin":[768364]};

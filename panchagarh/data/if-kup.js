@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kup"]={"kupij":[49158,2,508,754687],"kupijudin":[49162],"kupendra":[281950],"kupen":[305289,228754,171097,137064,34435],"kupanath":[418078],"kupuru":[585917,31675],"kupururam":[617564],"kupal":[778310],"kupin":[803100,9995,145],"kupijul":[803690],"kupiram":[818441,28854],"kupilal":[857022]};

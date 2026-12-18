@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kog"]={"kogorun":[542656],"kogesbori":[578828,79241,861,5819,58857,131401,8,422,81]};

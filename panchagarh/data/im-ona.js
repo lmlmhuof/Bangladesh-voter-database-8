@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ona"]={"ona":[21566,4596],"onabala":[285135],"onadini":[512428,208837],"onamika":[521265],"onasbori":[650996,2],"onamuni":[681504]};

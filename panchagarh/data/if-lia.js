@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lia"]={"liayakot":[676701]};

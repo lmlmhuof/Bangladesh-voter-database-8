@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:des"]={"desopriy":[69630,293618,407064],"des":[69632],"desu":[363921,1922,4,1998,51,503494],"desanath":[613333]};

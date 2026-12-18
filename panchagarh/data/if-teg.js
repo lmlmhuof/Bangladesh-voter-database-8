@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teg"]={"teguna":[627901,43571,1973,782,1637,2,2,22]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sei"]={"seitu":[61024,758521,2],"seim":[111471],"seila":[256126],"sein":[769091,36736]};

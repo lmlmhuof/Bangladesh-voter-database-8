@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dng"]={"dngu":[73896,164285],"dnguram":[75326],"dngo":[78262,119918,579519],"dnga":[658733,75659,139237],"dngke":[663103]};

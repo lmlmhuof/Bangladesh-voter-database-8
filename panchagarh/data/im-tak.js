@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tak"]={"takasbori":[66029,702475,2,53275,633,42387,2470,10],"takasi":[84365,373715,89],"takoja":[99965],"takomina":[355376],"tako":[450356,59,384898],"takisi":[458257],"takoli":[654906],"takuri":[719581],"taka":[847664],"takosi":[847792],"taki":[850784],"takasburi":[852331]};

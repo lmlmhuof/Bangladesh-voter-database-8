@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fig"]={"figuni":[296250],"figun":[823981]};

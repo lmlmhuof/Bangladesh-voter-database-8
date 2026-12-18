@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ada"]={"adal":[52045,175436,162135,435,418],"adajul":[134384],"adaludin":[226872,578429],"adalodin":[226887,568,28,162202],"adaj":[259680],"adamodin":[391392],"adalot":[466486,160020],"adam":[752228]};

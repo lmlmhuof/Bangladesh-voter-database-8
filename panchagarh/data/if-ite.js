@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ite"]={"iten":[67037,80,468960,17224],"itendr":[492903,1854,6555,2,17031]};

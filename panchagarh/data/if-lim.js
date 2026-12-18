@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lim"]={"limodin":[250222],"lim":[288535],"limot":[826330],"limotodin":[856803]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:elu"]={"elun":[19385,64768,17,6],"eluk":[338510],"eluja":[521129,1190]};

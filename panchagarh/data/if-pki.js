@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pki"]={"pkisor":[422177,40221]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pik"]={"pikoka":[244051],"pikil":[372536],"pikul":[431513],"piku":[459975],"pike":[503004]};

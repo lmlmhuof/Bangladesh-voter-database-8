@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oke"]={"okendronath":[128789,317222,101],"okemodin":[387316],"okendr":[481093,202454,63392],"okesbor":[500520],"okel":[780087]};

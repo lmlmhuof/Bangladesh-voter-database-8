@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ajn"]={"ajnesbor":[459909,235599,7229,2,2],"ajna":[502729,124,23880]};

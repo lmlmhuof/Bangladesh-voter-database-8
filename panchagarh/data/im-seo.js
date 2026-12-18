@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:seo"]={"seoda":[643348,139419],"seola":[671957,37654],"seoyasbori":[790504]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:buj"]={"bujiron":[337079],"bujon":[428067,12100],"buji":[482334,321792,20009,16,129],"bujan":[783711]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pis"]={"pisokin":[41461],"pisanoju":[67520,83458,508642,114332,67030],"pisanoji":[72337,121897,175018,161457,304912],"pisa":[199294],"pisanji":[431502],"pisanju":[431680,228118],"pisu":[436801],"pisanuju":[496321],"pisan":[690863],"pisanij":[726614],"pisida":[808187]};

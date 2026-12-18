@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:njo"]={"njoke":[672888]};

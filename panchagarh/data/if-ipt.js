@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipt"]={"iptaj":[735425]};
